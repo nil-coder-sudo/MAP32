@@ -1,0 +1,16 @@
+# Python 相關
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 你的地圖圖資 (重要：不要把幾萬張圖片傳到 GitHub，空間會爆掉)
+MAP32-DOWNLOADER/maps/
+
+# Arduino/ESP32 編譯暫存檔
+build/
+*.bin
+*.elf
+
+# MacOS 系統檔 (如果你是用 Mac 的話)
+.DS_Store
