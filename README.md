@@ -1,4 +1,4 @@
-# 🛰️ MAP32 OffLine Map ESP32
+# 🛰️ MAP32, OffLine Map ESP32
 ### An Ultra-Fast Offline GPS Navigation System for ESP32
 
 **MAP32** is a high-performance, completely offline GPS navigation and track logging system designed for the ESP32 platform. Featuring a sleek **Dark Mode** map interface, it allows riders, hikers, and makers to navigate through tens of thousands of pre-downloaded raster tiles with zero internet dependency.
